@@ -75,14 +75,13 @@ Used only for definition-style questions.
 ├── evals/
 │   ├── cost_tracker.py            # tracks token usage and estimated API cost
 │   ├── utils.py                   # shared utilities for evaluation like collecting tool calls
-│
+│   ├── README.md                  # directory info
 │   └── manual/
 │       ├── chatbot_run.py         # run the chatbot on evaluation datasets
 │       ├── eval_judge.py          # LLM judge for evaluating answers
 │       ├── evals_pipeline.py      # end-to-end evaluation pipeline
-│       ├── label_compare.py       # compare human labels vs judge labels to calibrate judge standards
+│       ├── label_compare.py       # compare human labels vs judge labels to calibrate judge prompts
 │       ├── streamlit_labeling.py  # optional UI for manual labeling
-│
 │       └── data/
 │           ├── questions.csv      # initial evaluation question set
 │           ├── questions_v2.csv   # second dataset
@@ -192,6 +191,13 @@ Store embeddings in a local Qdrant vector database for semantic search.
 ```bash
 uv run python -m chatbot_agent.pipelines.index_qdrant
 ```
+### Tests
+
+Run tests:
+
+```bash
+uv run pytest
+```
 
 ### Evaluation
 
@@ -201,16 +207,10 @@ run the chatbot on a question set
 evaluate responses using an LLM judge
 generate structured evaluation reports
 
-#### 1. run evaluation pipeline
+run evaluation pipeline
 
 ```bash
 uv run python -m evals.manual.evals_pipeline
-```
-
-#### 2.Run tests:
-
-```bash
-uv run pytest
 ```
 
 ## Possible Future Improvements
