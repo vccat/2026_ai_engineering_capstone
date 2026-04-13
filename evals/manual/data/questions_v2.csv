@@ -1,0 +1,67 @@
+question,group
+Why do astronauts float around inside a spaceship?,transcript_answer
+Can you explain how the water cycle works?,transcript_answer
+How come we have day and night?,transcript_answer
+Why do leaves turn different colors in autumn?,transcript_answer
+Can you tell me how bees help flowers and other plants?,transcript_answer
+What makes a rainbow show up in the sky?,transcript_answer
+How does the skeleton help your body?,transcript_answer
+Why do shadows get longer and shorter during the day?,transcript_answer
+How does the Sun help things grow on Earth?,transcript_answer
+Can you walk me through why volcanoes erupt?,transcript_answer
+I keep hearing the word evaporation — what does it mean?,definition
+What do people mean when they say galaxy?,definition
+Can you tell me what extinct means?,definition
+In science class they said friction — can you explain that word?,definition
+What does energy mean in science?,definition
+What exactly is a planet?,definition
+I heard the word orbit today. What does that mean?,definition
+Can you explain the term predator?,definition
+What about plants?,clarification
+Tell me about animals.,clarification
+Explain the big one.,clarification
+Tell me about light.,clarification
+What is it?,clarification
+Can you talk about science stuff?,clarification
+Why does this happen?,clarification
+Hi!,conversation
+Thanks for helping me learn science!,conversation
+What is your favorite science topic?,conversation
+Can you help me with science homework today?,conversation
+Science is fun.,conversation
+I like dinosaurs.,conversation
+Do you know a cool science fact?,conversation
+I want to learn something amazing today!,conversation
+You are really helpful.,conversation
+Can you explain quantum entanglement?,fallback
+How does blockchain work?,fallback
+What is string theory?,fallback
+What is CRISPR gene editing?,fallback
+How does a nuclear fusion reactor work?,fallback
+What is the Riemann hypothesis?,fallback
+Can you teach me machine learning?,fallback
+What causes inflation in the economy?,fallback
+What is why the sky blue happens?,edge_cases
+Why is gravity important?,edge_cases
+Why do magnets control the weather?,edge_cases
+Why does this happen?,edge_cases
+Can you define why the Moon changes shape?,edge_cases
+What is the reason rain falls called?,edge_cases
+How is energy important for running and playing?,edge_cases
+Why do atoms make people feel brave?,edge_cases
+Tell me what photosynthesis means, but make it a tiny bedtime story.,edge_cases
+Why is gravity important for astronauts on the Moon?,edge_cases
+How come weather listens to magnets?,edge_cases
+Why do Roblox planets float in space?,edge_cases
+How does this work in nature?,edge_cases
+How do plants stay alive?,edge_cases
+How are the Sun, plants, and animals connected?,multi_hop_explanation
+Why is water important for both weather and living things?,multi_hop_explanation
+How do the Moon and Earth work together to make tides?,multi_hop_explanation
+How do insects help both plants and the environment?,multi_hop_explanation
+How does the Sun help create wind and weather?,multi_hop_explanation
+Why do humans need both food and oxygen to live?,multi_hop_explanation
+How do plants, sunlight, and energy work together?,multi_hop_explanation
+Why do ecosystems need both animals and plants?,multi_hop_explanation
+How are soil, plants, and insects connected?,multi_hop_explanation
+How do clouds, rain, and rivers all connect to each other?,multi_hop_explanation

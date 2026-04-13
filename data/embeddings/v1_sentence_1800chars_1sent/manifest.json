@@ -1,0 +1,10 @@
+{
+  "chunk_set_id": "v1_sentence_1800chars_1sent",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_size": 384,
+  "created_at": "2026-03-18T07:44:58.725814+00:00",
+  "input_file": "/workspaces/2026_ai_engineering_capstone/data/chunks/v1_sentence_1800chars_1sent/chunks.jsonl",
+  "output_file": "/workspaces/2026_ai_engineering_capstone/data/embeddings/v1_sentence_1800chars_1sent/embeddings.jsonl",
+  "num_embeddings": 2103,
+  "batch_size": 64
+}

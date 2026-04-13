@@ -1,0 +1,33 @@
+question,group
+
+Why do fish breathe underwater?,explanation
+How can fish breathe in water?,explanation
+Why don’t fish drown?,explanation
+
+Why is the sky blue?,explanation
+Why does the sky look blue?,explanation
+
+How do bees make honey?,explanation
+
+What is gravity?,definition
+What does gravity mean?,definition
+
+What is habitat?,definition
+Is habitat like an animal home?,definition
+
+What is evaporation?,definition
+
+Tell me about space.,clarification
+How does it work?,clarification
+
+Who is the president of France?,fallback
+Can you help me with my math homework?,fallback
+Tell me about Minecraft commands.,fallback
+
+Why do magnets control the weather?,edge_cases
+Why does Minecraft have gravity?,edge_cases
+What is why the sky blue happens?,edge_cases
+Why do animals survive?,edge_cases
+
+How are frogs different from fish when they breathe?,multi_hop_explanation
+Why do some animals change color to survive?,multi_hop_explanation

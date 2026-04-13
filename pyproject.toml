@@ -1,0 +1,40 @@
+[project]
+name = "2026-ai-engineering-capstone"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jupyter>=1.1.1",
+    "logfire>=4.30.0",
+    "notebook>=7.5.5",
+    "pandas>=3.0.1",
+    "pydantic-ai>=1.73.0",
+    "qdrant-client>=1.17.1",
+    "sentence-transformers>=5.3.0",
+    "streamlit>=1.39",
+    "torch>=2.11.0",
+]
+
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["chatbot_agent*"]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-asyncio>=1.3.0",
+]
+
